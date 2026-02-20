@@ -1,1 +1,196 @@
-1
+## User Stories (Consolidated)
+
+### Mohamed’s User Stories (Amir)
+
+#### User Story 1 — Fast Booking & Last-Minute Changes  
+As **Amir** (a time-efficient businessman),  
+I want to quickly book flights and manage last-minute changes within a single interface,  
+So that I can maintain my professional schedule despite shifting deadlines.
+
+---
+
+#### User Story 2 — Visual Seat Selection for Comfort  
+As **Amir** (a business traveller who values comfort),  
+I want to select my preferred aisle seat from a clear visual seat map,  
+So that I can travel comfortably and avoid uncertainty.
+
+**Acceptance Criteria:**  
+- **Given** I am on the seat selection screen,  
+  **When** I click on an available aisle seat on the aircraft map,  
+  **Then** the seat should be highlighted and my total price updated if there is a selection fee.  
+
+- **Given** a seat is already reserved by another passenger,  
+  **When** I view the seat map,  
+  **Then** that seat should be greyed out and unclickable to avoid confusion.
+
+---
+
+#### User Story 3 — VAT Receipt / PDF Invoice  
+As **Amir** (the corporate expense claimant),  
+I want to download a PDF receipt for my booking immediately after payment,  
+So that I can upload it to my company's expense portal for reimbursement.
+
+**Acceptance Criteria:**  
+- **Scenario 1: Generating the PDF**  
+  **Given** I have successfully completed payment,  
+  **When** I click the **"Download Invoice"** button on the confirmation page,  
+  **Then** a PDF file should download containing the **Booking Reference**, **Flight Dates**, and **Total Price including VAT**.  
+
+- **Scenario 2: Accessing Past Receipts**  
+  **Given** I am logged into my account,  
+  **When** I view my **"Past Bookings"** history,  
+  **Then** I should see a **"Download Receipt"** button next to every completed flight.
+
+---
+
+### Weize’s User Stories (Margaret)
+
+#### User Story 1 — Full Keyboard + Screen Reader Booking  
+As **Margaret** (a visually impaired traveller using a screen reader),  
+I want to navigate the entire booking interface using only keyboard controls and audible cues (ARIA labels),  
+So that I can book flights independently without needing sighted assistance.
+
+**Acceptance Criteria:**  
+- **Given** I am using a screen reader,  
+  **When** I tab through the flight results,  
+  **Then** the system should audibly announce the **flight number**, **time**, and **price** using ARIA labels.  
+
+- **Given** I am navigating without a mouse,  
+  **When** I press the **'Enter'** key on the **"Book Now"** button,  
+  **Then** the system should progress me to the passenger information page immediately.
+
+---
+
+#### User Story 2 — Fuzzy Destination Search  
+As **Margaret** (an older traveler who may make typing errors),  
+I want to have the search bar suggest the correct destination even if I misspell it or miss a character (e.g., typing "Lndn" for "London"),  
+So that I can find my flights without the frustration of "No Results Found" errors or having to search again.
+
+**Acceptance Criteria:**  
+- **Given** I am typing a destination in the search bar,  
+  **When** I type **"Lndn"** instead of **"London"**,  
+  **Then** the system should display **"London"** as the top suggested result.  
+
+- **Given** I am typing a destination in the search,  
+  **When** I type **"CA8"** instead of **"CAI"**,  
+  **Then** the system should show results for **CAI Airport** without showing **"No results found"** and making me search again.
+
+---
+
+#### User Story 3 — Plain-Text Email Confirmation  
+As **Margaret** (the family organizer),  
+I want to receive a plain-text booking confirmation via email,  
+So that my screen reader can read the flight details to me without getting stuck on complex images or layout tables.
+
+**Acceptance Criteria:**  
+- **Scenario 1: Plain Text Availability**  
+  **Given** I have completed a booking,  
+  **When** the confirmation email arrives in my inbox,  
+  **Then** it must contain a **"Plain Text"** version that lists the **Reference Number** and **Flight Times** clearly without HTML tables.  
+
+- **Scenario 2: Screen Reader Parsing**  
+  **Given** I am viewing the confirmation page,  
+  **When** I use my screen reader (e.g., NVDA),  
+  **Then** it must read the itinerary in a logical order (**Date → Time → Flight Number**) rather than reading column headers randomly.
+
+---
+
+### Peijun’s User Stories (Alex)
+
+#### User Story 1 — Cancel/Delay Flight from Dashboard  
+As **Alex** (the Operations Agent),  
+I want to change a flight's status to cancelled or delayed via the dashboard,  
+So that public users stop booking tickets for that flight immediately.
+
+**Acceptance Criteria:**  
+- **Scenario 1: Instant Propagation**  
+  **Given** Flight 101 is currently **"On Time"**,  
+  **When** I change the status to **"Cancelled"** in the Admin Panel,  
+  **Then** any user currently viewing Flight 101 on the public search page must see the button change to **"Unavailable"** upon their next refresh.  
+
+- **Scenario 2: Preventing New Bookings**  
+  **Given** Flight 101 has just been marked **"Cancelled"**,  
+  **When** a user tries to submit a payment for a seat in their cart,  
+  **Then** the transaction must fail with a **"Flight no longer available"** error message.
+
+---
+
+#### User Story 2 — Search Booking by Reference  
+As **Alex** (the support agent),  
+I want to search for a booking using the unique booking reference number,  
+So that I can instantly pull up the correct customer details without scrolling through thousands of records.
+
+**Acceptance Criteria:**  
+- **Scenario 1: Successful Search**  
+  **Given** a booking exists with reference **"xxyy"**,  
+  **When** I enter **"xxyy"** into the admin search bar,  
+  **Then** the specific booking details (**passenger name, seat, price**) appear on screen.  
+
+- **Scenario 2: Handling Not Found**  
+  **Given** I enter a reference that does not exist (e.g., **"zzzz"**),  
+  **When** I hit search,  
+  **Then** the system must display **"No booking found"** rather than crashing or showing a blank table.
+
+---
+
+#### User Story 3 — Admin Seat Lock to Prevent Double Booking  
+As a flight reservation system administrator,  
+I can instantly lock a specific seat when booking it for someone,  
+So that a customer on the public website cannot accidentally book the same seat that I’m booking for someone else.
+
+**Acceptance Criteria:**  
+- **Given** that a seat is currently **"Available"** on the public website,  
+  **When** I select that seat in the Admin Panel to begin a manual booking,  
+  **Then** the seat status must instantly change to **"Unavailable"** for all other users on the public website.  
+
+- **Given** I have locked a seat for a manual booking,  
+  **When** I close the admin session or fail to complete the booking within a set time limit (**10 minutes**),  
+  **Then** the system must unlock and return the seat to **"Available"** status for public customers.
+
+---
+
+### Sam’s User Stories (Student Traveller)
+
+#### User Story 1 — Fast Search Results  
+As **Sam** (the tech literate student),  
+I can see flight search results load in a couple seconds,  
+So that I don't get frustrated and assume the website is broken or unsafe.
+
+**Acceptance Criteria:**  
+- **Given** that I have submitted a flight search,  
+  **When** the system processes the request,  
+  **Then** the results must be loaded and shown to me within a couple seconds on a standard 4G connection.  
+
+- **Given** that the search results are being fetched from the database,  
+  **When** the response time exceeds a couple seconds,  
+  **Then** the system must display a loading screen to reassure me that the site is functioning.
+
+---
+
+#### User Story 2 — Price Per Person (All Taxes Included)  
+As **Sam** (the budget organizer),  
+I can see the total price per person (including all taxes) immediately on the search results,  
+So that I know exactly how much money to request from my friends before we book.
+
+---
+
+#### User Story 3 — Visual Map with Stopovers  
+As **Sam** (the visual planner),  
+I can view my flight route and stopovers plotted on an interactive map,  
+So that I can instantly understand if a cheaper route has a complex or unreasonable layover.
+
+**Acceptance Criteria:**  
+- **Given** I have selected a flight from **"London"** to **"Tokyo"** with a stop in **"Dubai"**,  
+  **When** I view the details page,  
+  **Then** the map must show three pins (**London, Dubai, Tokyo**) and a line connecting them.  
+
+- **Given** the map API fails to load or the airport coordinates are missing,  
+  **When** I view the flight details,  
+  **Then** the system must fail gracefully and show a text-based list of stopovers instead of a broken map.
+
+---
+
+#### User Story 4 — Share Itinerary Link  
+As **Sam** (the group’s planner),  
+I can copy a direct link to a specific flight itinerary,  
+So that I can share it in my group chat and get approval from my friends without them having to search for it themselves.
