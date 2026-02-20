@@ -7,7 +7,6 @@ As **Amir** (a time-efficient businessman),
 I want to quickly book flights and manage last-minute changes within a single interface,  
 So that I can maintain my professional schedule despite shifting deadlines.
 
----
 
 #### User Story 2 — Visual Seat Selection for Comfort  
 As **Amir** (a business traveller who values comfort),  
@@ -23,7 +22,6 @@ So that I can travel comfortably and avoid uncertainty.
   **When** I view the seat map,  
   **Then** that seat should be greyed out and unclickable to avoid confusion.
 
----
 
 #### User Story 3 — VAT Receipt / PDF Invoice  
 As **Amir** (the corporate expense claimant),  
@@ -59,7 +57,6 @@ So that I can book flights independently without needing sighted assistance.
   **When** I press the **'Enter'** key on the **"Book Now"** button,  
   **Then** the system should progress me to the passenger information page immediately.
 
----
 
 #### User Story 2 — Fuzzy Destination Search  
 As **Margaret** (an older traveler who may make typing errors),  
@@ -75,7 +72,6 @@ So that I can find my flights without the frustration of "No Results Found" erro
   **When** I type **"CA8"** instead of **"CAI"**,  
   **Then** the system should show results for **CAI Airport** without showing **"No results found"** and making me search again.
 
----
 
 #### User Story 3 — Plain-Text Email Confirmation  
 As **Margaret** (the family organizer),  
@@ -93,7 +89,6 @@ So that my screen reader can read the flight details to me without getting stuck
   **When** I use my screen reader (e.g., NVDA),  
   **Then** it must read the itinerary in a logical order (**Date → Time → Flight Number**) rather than reading column headers randomly.
 
----
 
 ### Peijun’s User Stories (Alex)
 
@@ -113,7 +108,6 @@ So that public users stop booking tickets for that flight immediately.
   **When** a user tries to submit a payment for a seat in their cart,  
   **Then** the transaction must fail with a **"Flight no longer available"** error message.
 
----
 
 #### User Story 2 — Search Booking by Reference  
 As **Alex** (the support agent),  
@@ -131,7 +125,6 @@ So that I can instantly pull up the correct customer details without scrolling t
   **When** I hit search,  
   **Then** the system must display **"No booking found"** rather than crashing or showing a blank table.
 
----
 
 #### User Story 3 — Admin Seat Lock to Prevent Double Booking  
 As a flight reservation system administrator,  
@@ -147,7 +140,6 @@ So that a customer on the public website cannot accidentally book the same seat 
   **When** I close the admin session or fail to complete the booking within a set time limit (**10 minutes**),  
   **Then** the system must unlock and return the seat to **"Available"** status for public customers.
 
----
 
 ### Sam’s User Stories (Student Traveller)
 
@@ -165,14 +157,12 @@ So that I don't get frustrated and assume the website is broken or unsafe.
   **When** the response time exceeds a couple seconds,  
   **Then** the system must display a loading screen to reassure me that the site is functioning.
 
----
 
 #### User Story 2 — Price Per Person (All Taxes Included)  
 As **Sam** (the budget organizer),  
 I can see the total price per person (including all taxes) immediately on the search results,  
 So that I know exactly how much money to request from my friends before we book.
 
----
 
 #### User Story 3 — Visual Map with Stopovers  
 As **Sam** (the visual planner),  
@@ -188,7 +178,6 @@ So that I can instantly understand if a cheaper route has a complex or unreasona
   **When** I view the flight details,  
   **Then** the system must fail gracefully and show a text-based list of stopovers instead of a broken map.
 
----
 
 #### User Story 4 — Share Itinerary Link  
 As **Sam** (the group’s planner),  
