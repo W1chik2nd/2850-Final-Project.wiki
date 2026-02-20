@@ -71,17 +71,17 @@ These stories have been prioritized to guide our first sprint.
 **Location**: Laidlaw Library  
 **Attendees**: Abdelrahman, Mohamed, Weize, Peijun  
 
-**Meeting outcomes**:
+**Meeting outcomes:**  
 **1. Review & Finalisation of Requirements**  
 We reviewed our previously defined personas and job stories to ensure they accurately represent our target users and cover the system’s core functionality.
 
 **Personas Review:**  
-- Revisited the 4 personas and refined details to better align with project scope and testing goals.  
-- Confirmed they collectively cover booking needs, admin workflows, usability, and accessibility expectations.
+Revisited the 4 personas and refined details to better align with project scope and testing goals.  
+Confirmed they collectively cover booking needs, admin workflows, usability, and accessibility expectations.
 
 **Job Stories Review:**  
-- Walked through the job story backlog and made final wording and scope adjustments.  
-- Ensured stories are clear, testable, and suitable for sprint planning.
+Walked through the job story backlog and made final wording and scope adjustments.  
+Ensured stories are clear, testable, and suitable for sprint planning.
 
 
 **2. Sprint Goals & Interface Wireframing**  
