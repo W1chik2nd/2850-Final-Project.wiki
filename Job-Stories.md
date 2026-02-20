@@ -1,4 +1,4 @@
-## User Stories (Consolidated)
+## User Stories
 
 ### Mohamed’s User Stories (Amir)
 
@@ -89,6 +89,7 @@ So that my screen reader can read the flight details to me without getting stuck
   **When** I use my screen reader (e.g., NVDA),  
   **Then** it must read the itinerary in a logical order (**Date → Time → Flight Number**) rather than reading column headers randomly.
 
+---  
 
 ### Peijun’s User Stories (Alex)
 
@@ -140,8 +141,9 @@ So that a customer on the public website cannot accidentally book the same seat 
   **When** I close the admin session or fail to complete the booking within a set time limit (**10 minutes**),  
   **Then** the system must unlock and return the seat to **"Available"** status for public customers.
 
+---  
 
-### Sam’s User Stories (Student Traveller)
+### Abdelrahman’s User Stories (Sam)
 
 #### User Story 1 — Fast Search Results  
 As **Sam** (the tech literate student),  
