@@ -63,12 +63,8 @@ These stories have been prioritized to guide our first sprint.
 * Planning ahead: Discuss sprint goal so we can start working on it next time we meet.
 
 
-# Meeting 2: Project Kick-off & Infrastructure Setup
-**​Date**: 20/02/2026  
-**Time**: 14:00 - 15:00  
-**Location**: Laidlaw Library  
-**Attendees**: Abdelrahman, Mohamed, Weize, Peijun  
-**Meeting outcomes**:  
+---
+
 # Meeting 2: Persona & Sprint Planning Review + Initial Database Design  
 **Date**: 20/02/2026  
 **Time**: 14:00 - 15:00  
@@ -88,7 +84,6 @@ We reviewed our previously defined personas and job stories to ensure they accur
 - Walked through the job story backlog and made final wording and scope adjustments.  
 - Ensured stories are clear, testable, and suitable for sprint planning.
 
----
 
 **2. Sprint Goals & Interface Wireframing**  
 We moved from requirements into sprint planning by mapping user stories into sprint goals and creating initial UI wireframes for the first development targets.
@@ -97,7 +92,6 @@ We moved from requirements into sprint planning by mapping user stories into spr
 - Selected **2 sprint goals** to focus on first, based on user story priorities.  
 - Produced **2 corresponding interface wireframes** (one per sprint goal) to guide early implementation and ensure the UI matches the intended user flow.
 
----
 
 **3. Initial Database Diagram Setup**  
 We started turning user stories into a data model by creating the first version of the system database diagram.
@@ -107,14 +101,12 @@ We started turning user stories into a data model by creating the first version 
 - Produced a first draft that supports the core booking flow and can be extended later as features grow.  
 - Kept the diagram flexible for future expansion (e.g., stopovers/visual map integration, admin management features).
 
----
 
 **Action Items**  
 - Abdelrahman & Mohamed: Finalise the 2 sprint goals and clean up the 2 interface wireframes.  
 - Weize & Peijun: Refine the first database diagram draft and prepare it for future extensions.  
 - All members: Update the documentation so the final personas, job stories, sprint goals, and outputs are reflected in the wiki/board.
 
----
 
 **Next Meeting**  
  
