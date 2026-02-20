@@ -71,7 +71,7 @@ These stories have been prioritized to guide our first sprint.
 **Location**: Laidlaw Library  
 **Attendees**: Abdelrahman, Mohamed, Weize, Peijun  
 
-** Meeting outcomes**  
+**Meeting outcomes**  
 
 **1. Review & Finalisation of Requirements**  
 We reviewed our previously defined personas and job stories to ensure they accurately represent our target users and cover the system’s core functionality.
