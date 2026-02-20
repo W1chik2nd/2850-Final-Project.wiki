@@ -1,3 +1,113 @@
-peijun gu
+## Personas
 
+### Persona #1: Sam (Student Traveller) — (Abdelrahman)
 
+**Context & Role:**  
+Sam, 21. Final year university student with a tight budget but loves travelling. He plans ahead to get the best travel deals. As a computer science student, he is highly tech-literate and gets annoyed by slow or unresponsive websites. He travels with friends, so he needs to share flight details easily for group approval.
+
+**Goals & Success:**  
+- **Efficiency:** Find the cheapest dates and routes without slow loading screens.  
+- **Price Transparency:** See the full price (including taxes) upfront to split costs accurately.  
+- **Collaboration:** Easily share flight details (e.g., **Copy Link** / **Share Itinerary**) with a group chat to get approval before booking.
+
+**Pain Points:**  
+- **Unresponsive Interfaces:** Buttons not reacting immediately or pages freezing during search.  
+- **Mobile Incompatibility:** Sites breaking on mobile viewports when researching between lectures.  
+- **Confusing Layovers:** Dislikes text-only itineraries; prefers visualising layovers.
+
+**Constraints & Non-goals:**  
+**Constraints:**  
+- If the website takes too long to load, he assumes it is buggy and unsafe.  
+- Uses a student debit card with a daily spending limit and no credit facility. He cannot front the cost for the whole group, so he must know the **price per person**.  
+- Rarely books immediately; he must wait for group approval, so sharing the itinerary is essential.
+
+**Non-goals:**  
+- Doesn’t care about luxury (upgrades, lounge access). Expects the system to show the cheapest standard fare without upsells.  
+- Does not care about miles/tier points; always chooses the cheapest ticket.  
+- Doesn’t care which airline operates the flight; will book unknown carriers if cheaper.
+
+---
+
+### Persona #2: Amir (Business Traveller) — (Mohamed)
+
+**Context & Role:**  
+Amir, 58. Management consultant travelling frequently for client meetings across cities. Books on short notice and often adjusts plans due to schedule changes. He prefers the fastest routes and comfortable seats. Primarily books on laptop during work hours but checks booking details on mobile while travelling.
+
+**Goals & Success:**  
+- **Time Efficiency:** Filter **direct flights only** and sort by **shortest duration** to find the quickest route.  
+- **Comfort:** Book a comfort seat in advance.  
+- **Flexibility:** Easily modify or cancel bookings when plans change.  
+- **Loyalty Value:** Track and benefit from loyalty points automatically.
+
+**Pain Points:**  
+- Slow loading or cluttered booking flows.  
+- Unclear seat availability or booking status.  
+- Delays in processing modification/cancellation requests.  
+- Having to call support to modify trips or request a VAT invoice.
+
+**Constraints & Non-goals:**  
+**Constraints:**  
+- Needs quick booking and last-minute modifications near departure time.  
+- Uses both laptop and mobile; requires consistent performance across devices.  
+- Requires immediate, itemised VAT receipt for reimbursement.
+
+**Non-goals:**  
+- Does not care about price; prioritises convenience and time.  
+- Travels solo; will never use **Share Itinerary** and views those buttons as clutter.  
+- Does not care about hotel/transfer upsells; company arranges these.
+
+---
+
+### Persona #3: Margaret (Accessibility User) — (Weize)
+
+**Context & Role:**  
+Margaret, 68. Retired teacher who enjoys travelling with her family and books holiday flights for them. Due to age-related vision decline, she increases text size and sometimes uses a screen reader. She prefers clear, simple, well-structured interfaces.
+
+**Goals & Success:**  
+- **Fuzzy Search:** Can make spelling mistakes but expects the system to return intended results without retyping.  
+- **Verification:** Wants a **Review** step showing itinerary in plain-text, high-contrast format for manual reading or screen reader confirmation.  
+- **Accessible Retrieval:** Needs booking confirmation via plain-text email or a simple PDF (not graphic-heavy HTML emails).
+
+**Pain Points:**  
+- **Screen Reader Compatibility:** Incomplete support makes navigation difficult.  
+- **Timer Anxiety:** Session countdowns cause panic; she abandons purchases to avoid rushed mistakes.  
+- **Contrast Issues:** Cannot read low-contrast text (e.g., grey placeholder text on white background).
+
+**Constraints & Non-goals:**  
+**Constraints:**  
+- **Keyboard Navigation:** Uses tab key; focus state must be thick, high-contrast, and clearly visible.  
+- **Screen Reader Tags:** All images need alt-text; icons need aria-labels for screen readers.  
+- **Zoom Stability:** Layout must not break or require horizontal scrolling at high zoom levels.
+
+**Non-goals:**  
+- Does not care about animations or fancy UI; just wants to book easily.  
+- Does not want complex account creation.  
+- Does not prioritise frequent flyer status or airline reward points.
+
+---
+
+### Persona #4: Alex (Admin User) — (Peijun Gu)
+
+**Context & Role:**  
+Alex is the administrator of the flight reservation system and works in the airline operations office. He understands reservation and ticketing procedures and can quickly query prices and seat availability. He verifies customer booking information, maintains reservation accuracy, handles errors/system issues, and ensures stable system operation.
+
+**Goals & Success:**  
+- **Accuracy:** Ensure reservation info is correct and seat allocation matches system records.  
+- **Reduce Impact:** Prevent double/over-booking; when selecting a seat/flight to modify, the system must **instantly lock** it from the public interface to prevent race conditions.  
+- **Efficiency:** Manage disruptions (e.g., cancellations) via a single **update status** action that notifies affected passengers and blocks new bookings automatically.
+
+**Pain Points:**  
+- Wastes time scrolling long lists to find a booking; needs search by **booking reference**.  
+- Public site updates lag after cancellations, allowing new bookings for cancelled flights and creating refund workload.  
+- Must restart bookings when public users take seats he was booking for customers (race condition frustration).
+
+**Constraints & Non-goals:**  
+**Constraints:**  
+- **Delay Prediction:** Cannot predict delays/cancellations; needs frequent flight status monitoring.  
+- **Inventory Lock:** Selecting a seat for rebooking must instantly lock inventory from the customer side.  
+- **Legacy Hardware:** Office computers are 4 years old with limited bandwidth; app must be lightweight.
+
+**Non-goals:**  
+- Does not care about interface attractiveness; wants stability, accuracy, and speed.  
+- Not responsible for adding flights or adjusting prices; does not want those capabilities.  
+- Does not need tutorials; he is an expert user.
