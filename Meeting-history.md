@@ -116,7 +116,7 @@ We started turning user stories into a data model by creating the first version 
 
 
 ***
-# ## # Meeting 3: Sprint 1 Planning & Role Allocation
+# Meeting 3: Sprint 1 Planning & Role Allocation
 Date: February 23, 2026
 
 Location: EBL
