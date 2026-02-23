@@ -116,10 +116,10 @@ We started turning user stories into a data model by creating the first version 
 ---
 
 # Meeting 3: Sprint 1 Planning & Role Allocation
-**Date**: 20/23/2026
-**Time**: 14:00 - 15:00  
-**Location**: EBL
-**Attendees**: Abdelrahman, Mohamed, Weize, Peijun
+**Date**: 20/23/2026  
+**Time**: 14:00 - 15:00    
+**Location**: EBL  
+**Attendees**: Abdelrahman, Mohamed, Weize, Peijun  
 
 ## Objective
 The goal of this meeting was to split roles for Sprint 1 and ensure the repository is ready for everyone to start contributing.
