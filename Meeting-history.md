@@ -112,3 +112,46 @@ We started turning user stories into a data model by creating the first version 
 - Review the current project setup and confirm that sprint goals, wireframes, and the database diagram are ready to support implementation.  
 - Agree on task allocation and workflow for the sprint.  
 - Start coding after the meeting: create initial tickets, assign responsibilities, and begin implementation immediately after the session ends.
+***
+
+
+***
+# ## # Meeting 3: Sprint 1 Planning & Role Allocation
+Date: February 23, 2026
+
+Location: EBL
+
+Attendance: Abdelrahman, Mohamed, Weize, Peijun
+
+## Objective
+The goal of this meeting was to split roles for Sprint 1 and ensure the repository is ready for everyone to start contributing.
+
+## Role Allocation
+We have assigned the following roles for Sprint 1:
+
+
+Abdelrahman (Backend): 
+* Set up the Ktor framework
+* Manage repository structure and Ktlint formatting.
+
+Mohamed (Frontend - HTML/CSS):
+
+* Code the two wireframes/pages for the flight search interface.
+* Implement basic Pebble templates (.peb) for the home page.
+
+Weize (Database & SQL):
+
+* Design the initial flight database schema.
+* Draft SQL DSL for basic flight insertion and search.
+
+Peijun (Login System):
+
+* Research Ktor's Authentication and Sessions plugins.
+* Implement a simple login form using Password4j for secure hashing.
+
+## Next Steps:
+
+* In-Person Product Owner Meeting: We will meet with the product owner to show our initial search prototype.
+
+* Refinement: Implement the feedback we recieve from the product owner.
+
