@@ -156,7 +156,7 @@ Peijun (Login System):
 ***
 
 
-# Meeting History: Product Owner Check-in
+# Product Owner Check-in
 **Date:** Thursday, 26th February
 
 **Time:** 1:00 PM - 1:30 PM
