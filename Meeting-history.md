@@ -121,10 +121,10 @@ We started turning user stories into a data model by creating the first version 
 **Location**: EBL  
 **Attendees**: Abdelrahman, Mohamed, Weize, Peijun  
 
-## Objective
+**Objective**
 The goal of this meeting was to split roles for Sprint 1 and ensure the repository is ready for everyone to start contributing.
 
-## Role Allocation
+**Role Allocation**
 We have assigned the following roles for Sprint 1:
 
 
@@ -147,9 +147,39 @@ Peijun (Login System):
 * Research Ktor's Authentication and Sessions plugins.
 * Implement a simple login form using Password4j for secure hashing.
 
-## Next Steps:
+**Next Steps:**
 
 * In-Person Product Owner Meeting: We will meet with the product owner to show our initial search prototype.
 
 * Refinement: Implement the feedback we recieve from the product owner.
 
+***
+
+
+# Meeting History: Product Owner Check-in
+**Date:** Thursday, 26th February
+
+**Time:** 1:00 PM - 1:30 PM
+
+**Location:** Bragg 2.23
+
+**Attendees:** Abdelrahman, Mohammed, Weize, Peijun, Product Owner
+
+**Purpose of the Meeting:**
+We scheduled this meeting with the Product Owner to review our plans for the flight booking system and make sure we actually understood the requirements. We wanted to ask questions and clear up any misconceptions before we get too deep into coding and building the database.
+
+**What We Discussed:**
+
+* Reviewing the Sprint Goal: We showed them our Sprint 1 goal (building a responsive system for logging in, searching, and sharing flights). They confirmed we are on the right track and that the scope is good for this sprint.
+
+* Clearing up Misconceptions: We asked specific questions to clarify some of the confusing parts of the assignment. For example, we got a better idea of exactly how the "sharing" feature should work and what the acceptance criteria should actually look like.
+
+* Workflow Update: We briefly let them know we sorted out our technical setup, including fixing our JDK 25 issues and getting our GitHub branches and CI workflow ready to go.
+
+**Next Steps / Action Items:**
+
+* Expand Personas and Stories: We need to create more detailed user personas and additional user stories to make sure we’re covering all the different types of people who might use the system.
+
+* Adopt a Design-Based Strategy: Even though we’re on the right track, we’re going to focus more on the design side first. This will help us make sure the whole team is on the same page and agrees on how the app should look and work before we get too deep into the code.
+
+* Finish our Sprint 1 goal: Still our sprint goal is not yet complete, we aim to finish it off soon.
