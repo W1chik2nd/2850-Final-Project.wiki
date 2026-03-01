@@ -145,7 +145,7 @@ So that a customer on the public website cannot accidentally book the same seat 
 
 ### Abdelrahman’s User Stories (Sam & Chloe):
 
-# Sam User Stories: 
+### Sam User Stories: 
 
 #### User Story 1 — Fast Search Results  
 As **Sam** (the tech literate student),  
@@ -188,7 +188,7 @@ As **Sam** (the group’s planner),
 I can copy a direct link to a specific flight itinerary,  
 So that I can share it in my group chat and get approval from my friends without them having to search for it themselves.
 
-# Chloe User Stories:
+### Chloe User Stories:
 
 #### User Story 1 — Account Creation
 As a frequent solo traveler (Chloe),  
