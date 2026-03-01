@@ -111,3 +111,41 @@ Alex is the administrator of the flight reservation system and works in the airl
 - Does not care about interface attractiveness; wants stability, accuracy, and speed.  
 - Not responsible for adding flights or adjusting prices; does not want those capabilities.  
 - Does not need tutorials; he is an expert user.
+
+***
+### Persona #5: Chloe (Solo traveller) — (Abdelrahman)
+
+**Context & Role: **
+
+Chloe, 27. Starbucks Barista who loves taking solo trips to explore new cities or visit long-distance friends. Since she pays for everything herself, she is highly strategic about collecting loyalty points and air miles to help fund her independent travels. She manages all her own itineraries and relies on seamless digital experiences to keep her personal travel data organized in one place. 
+
+ 
+**Goals & Success: **
+
+* **Account Creation:** Wants to create a secure account to save her searches and traveler details so she doesn't have to input the same information everytime she books a trip. 
+
+* **Loyalty Maximization:** Wants to securely save her frequent flyer numbers to her profile so they automatically apply to every booking she makes, ensuring she never misses out on points.  
+
+* **Budget Tracking:** Wants to easily view her past booking history and exactly how much she paid for previous trips so she can accurately estimate budgets for future holidays.  
+
+**Pain Points: **
+
+* **Data Loss:** Gets incredibly frustrated when she finds the perfect flight but loses it because she couldn't save her session or create an account.  
+
+* **Missed Rewards:** Hates having to manually hunt down and type in her 10-digit airline loyalty numbers for every single flight, which sometimes leads to typos and missing out on valuable miles.  
+
+* **Financial Uncertainty:** Dislikes losing track of what she spent on flights last year, making it hard to tell what a "good deal" looks like now when booking new trips.  
+
+**Constraints & Non-goals: **
+
+**Constraints:**  
+
+* Chloe sometimes uses public Starbucks Wi-Fi, so she relies on secure login/logout features to keep her personal booking data, payment info, and loyalty numbers safe. 
+
+* Chloe often researches flights on her phone during her work breaks. Because her sessions are frequently interrupted, the system must keep her securely logged in so she doesn't lose her flight selection when she closes her browser/phone. 
+
+**Non-goals:  **
+
+* Chloe doesn’t care for luxury business class upgrades right now, her primary use for loyalty points is to score free economy flights for herself later. 
+
+* Chloe doesn't want promotional spam emails, she only creates an account for the functional benefit of saving data, reviewing history, and earning miles. 
