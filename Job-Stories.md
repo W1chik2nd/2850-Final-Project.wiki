@@ -143,7 +143,9 @@ So that a customer on the public website cannot accidentally book the same seat 
 
 ---  
 
-### Abdelrahman’s User Stories (Sam)
+### Abdelrahman’s User Stories (Sam & Chloe):
+
+# Sam User Stories: 
 
 #### User Story 1 — Fast Search Results  
 As **Sam** (the tech literate student),  
@@ -185,3 +187,40 @@ So that I can instantly understand if a cheaper route has a complex or unreasona
 As **Sam** (the group’s planner),  
 I can copy a direct link to a specific flight itinerary,  
 So that I can share it in my group chat and get approval from my friends without them having to search for it themselves.
+
+# Chloe User Stories:
+
+#### User Story 1 — Account Creation
+As a frequent solo traveler (Chloe),  
+I want to create a secure account,  
+So that I don't have to manually enter my personal information every time I book a new trip.
+
+**Acceptance Criteria:**  
+- **Given** the user is on the registration page, 
+  **When** they enter a properly formatted email and a secure password and submit the form,  
+  **Then** the system creates a new account, securely stores the data, and redirects them to the login page with a success message. 
+
+- **Given** the user is filling out the registration form, 
+  **When** they enter an invalid email format or an unsafe password,
+  **Then** the system prevents account creation and displays an error message explaining why.
+
+
+#### User Story 2 — Previous Bookings
+As a budget-conscious student (Chloe), 
+I want to view a history of my past flights and exactly how much I paid for them, 
+So that I can estimate a realistic budget for my upcoming trips. 
+
+**Acceptance Criteria:**  
+- **Given** the user is logged into their account, 
+  **When** they navigate to the "Previous Bookings" section
+  **Then** the system displays a chronological list of their past trips. 
+
+- **Given** the user is viewing their booking history
+  **When** they look at a specific past trip,
+  **Then** the interface clearly displays the date, destination, airline, and the exact final price paid. 
+
+#### User Story 3 — Loyalty Progarm
+As a strategic budgeter (Chloe),  
+I want to my airline frequent flyer number to be automatically linked to my profile,  
+So that they automatically apply to my bookings and I never miss out on earning miles for free flights. 
+
