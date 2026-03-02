@@ -164,7 +164,7 @@ So that I don't get frustrated and assume the website is broken or unsafe.
 
 #### User Story 2 — Price Per Person (All Taxes Included)  
 As **Sam** (the budget organizer),  
-I can see the total price per person (including all taxes) immediately on the search results,  
+I can see the total trip price (including all taxes) immediately on the search results,  
 So that I know exactly how much money to request from my friends before we book.
 
 
@@ -192,7 +192,7 @@ So that I can share it in my group chat and get approval from my friends without
 
 #### User Story 1 — Account Creation
 As a frequent solo traveler (Chloe),  
-I want to create a secure account,  
+I can create a secure account,  
 So that I don't have to manually enter my personal information every time I book a new trip.
 
 **Acceptance Criteria:**  
@@ -207,7 +207,7 @@ So that I don't have to manually enter my personal information every time I book
 
 #### User Story 2 — Previous Bookings
 As a budget-conscious student (Chloe), 
-I want to view a history of my past flights and exactly how much I paid for them, 
+I can view a history of my past flights and exactly how much I paid for them, 
 So that I can estimate a realistic budget for my upcoming trips. 
 
 **Acceptance Criteria:**  
@@ -220,7 +220,15 @@ So that I can estimate a realistic budget for my upcoming trips.
   **Then** the interface clearly displays the date, destination, airline, and the exact final price paid. 
 
 #### User Story 3 — Loyalty Progarm
-As a strategic budgeter (Chloe),  
-I want to my airline frequent flyer number to be automatically linked to my profile,  
-So that they automatically apply to my bookings and I never miss out on earning miles for free flights. 
+As a strategic budgeter (Chloe), 
+I can see a dedicated loyalty rewards page where I can view my loyalty points and redemption options, 
+So that I can track my progress toward free flights and easily decide how to spend my miles.
 
+**Acceptance Criteria:**  
+- **Given** the user is logged into their account and navigates to the "Loyalty Dashboard" page,
+  **When** the dashboard loads,
+  **Then** the system clearly displays their current, up-to-date points balance at the top of the screen.
+
+- **Given** the user has previously booked flights,
+  **When** they view the rewards dashboard,
+  **Then** the system displays a "Points History" section showing the exact amount of miles earned for past trips and the amount of points redeemed on flights.
