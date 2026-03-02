@@ -54,8 +54,8 @@ So that I can book flights independently without needing sighted assistance.
   **Then** the system should audibly announce the **flight number**, **time**, and **price** using ARIA labels.  
 
 - **Given** I am navigating without a mouse,  
-  **When** I press the **'Enter'** key on the **"Book Now"** button,  
-  **Then** the system should progress me to the passenger information page immediately.
+  **When** I press the **'Enter'** key on the **"Search Flights"** button,  
+  **Then** the system should progress me to the next page showcasing the avaliable flights immediately.
 
 
 #### User Story 2 — Fuzzy Destination Search  
