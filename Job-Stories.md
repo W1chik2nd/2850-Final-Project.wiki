@@ -60,17 +60,17 @@ So that I can book flights independently without needing sighted assistance.
 
 #### User Story 2 — Fuzzy Destination Search  
 As **Margaret** (an older traveler who may make typing errors),  
-I want to have the search bar suggest the correct destination even if I misspell it or miss a character (e.g., typing "Lndn" for "London"),  
+I want to have the search bar suggest the correct destination even if I misspell it or miss a character,  
 So that I can find my flights without the frustration of "No Results Found" errors or having to search again.
 
 **Acceptance Criteria:**  
 - **Given** I am typing a destination in the search bar,  
-  **When** I type **"Lndn"** instead of **"London"**,  
+  **When** I type **"Lodon"** instead of **"London"**,  
   **Then** the system should display **"London"** as the top suggested result.  
 
 - **Given** I am typing a destination in the search,  
-  **When** I type **"CA8"** instead of **"CAI"**,  
-  **Then** the system should show results for **CAI Airport** without showing **"No results found"** and making me search again.
+  **When** I type something that doesn't match any of the avaliable airpots
+  **Then** the system should prompt me to retype a valid airport without taking me to a "No results found" and making me search again.
 
 
 #### User Story 3 — Plain-Text Email Confirmation  
