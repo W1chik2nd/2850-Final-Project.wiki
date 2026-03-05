@@ -67,8 +67,7 @@ Acceptance Criteria Met:
  * User receives a digital confirmation screen with a unique reference code.
 
 Failure Case Handled: 
- * If a user attempts to book a seat that has already been taken by someone else, the system catches the error and returns a meaningful "Seat        
-unavailable" message instead of crashing.
+ * If a user attempts to book a seat that has already been taken by someone else, the system catches the error and returns a meaningful "Seat unavailable" message instead of crashing.
 
 **2. Code Quality Baseline**
 
