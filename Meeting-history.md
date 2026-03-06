@@ -191,9 +191,8 @@ We scheduled this meeting with the Product Owner to review our plans for the fli
 **Time**: 16:00 - 17:00  
 **Location**: Bragg
 **Attendees**: Abdelrahman, Weize, Peijun  
-**Meeting outcomes**:  
 
-**Meeting outcomes:**
+**Meeting outcomes**:
 
 **1. Sprint 2 Goal Definition**
 We met to officially close out Sprint 1 and define the exact scope and deliverables for Sprint 2.
