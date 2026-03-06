@@ -200,7 +200,7 @@ We met to officially close out Sprint 1 and define the exact scope and deliverab
 **Agreed Sprint 2 Goal:** Develop the core booking flow. A user must be able to select a flight, pick a specific seat from a visual map, finalize the booking, earn loyalty points, and receive confirmation of their booking.
 
 **2. Role Assignments & Task Delegation**
-To ensure efficient parallel development and avoid Git merge conflicts, we broke down the Sprint 2 goal and assigned roles to each team member.
+To ensure efficient parallel development and CI/CD, we broke down the Sprint 2 goal and assigned roles to each person.
 
 Abdelrahman: [Loyalty Points/Page Integration. Responsible for calculating the loyalty points earned per flight, writing the automated tests for the booking flow, and ensuring the confirmation page meets accessibility standards.] 
 
