@@ -216,5 +216,4 @@ Peijun: [ Responsible for designing the interactive Seat Map in a new checkout.p
 
 **4. Next meeting**
 * Review the initial seat map wireframes and verify the backend database can store a booking.
-
 * Planning ahead: Discuss how to implement race conditions, such as two users trying to book the same seat at the same time.
