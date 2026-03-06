@@ -4,6 +4,7 @@
 **Location**: Laidlaw Library  
 **Attendees**: Abdelrahman, Mohamed, Weize, Peijun  
 **Meeting outcomes**:  
+
 **1. Core Strategy & Foundations**
 We met to establish our working practices and agree on the technical foundation for the Flight Booking System.
 
@@ -183,3 +184,37 @@ We scheduled this meeting with the Product Owner to review our plans for the fli
 * Adopt a Design-Based Strategy: Even though we’re on the right track, we’re going to focus more on the design side first. This will help us make sure the whole team is on the same page and agrees on how the app should look and work before we get too deep into the code.
 
 * Finish our Sprint 1 goal: Still our sprint goal is not yet complete, we aim to finish it off soon.
+
+***
+# Meeting 3: Project Kick-off & Infrastructure Setup
+**​Date**: 05/03/2026  
+**Time**: 16:00 - 17:00  
+**Location**: Bragg
+**Attendees**: Abdelrahman, Weize, Peijun  
+**Meeting outcomes**:  
+
+**Meeting outcomes:**
+
+**1. Sprint 2 Goal Definition**
+We met to officially close out Sprint 1 and define the exact scope and deliverables for Sprint 2.
+
+**Agreed Sprint 2 Goal:** Develop the core booking flow. A user must be able to select a flight, pick a specific seat from a visual map, finalize the booking, earn loyalty points, and receive confirmation of their booking.
+
+**2. Role Assignments & Task Delegation **
+To ensure efficient parallel development and avoid Git merge conflicts, we broke down the Sprint 2 goal and assigned roles to each team member.
+
+Abdelrahman: [Loyalty Points/Page Integration. Responsible for calculating the loyalty points earned per flight, writing the automated tests for the booking flow, and ensuring the confirmation page meets accessibility standards.] 
+
+Weize: [Responsible for setting up the Bookings table, updating Tables.kt, and creating the FlightService logic for generating confirmation codes.]
+
+Peijun: [ Responsible for designing the interactive Seat Map in a new checkout.peb file and handling the form submission logic.]
+
+**3. Action Items **
+* Close out all remaining Sprint 1 tickets on the Kanban board.
+* Work on our assigned roles/tasks.
+
+
+**4. Next meeting **
+* Review the initial seat map wireframes and verify the backend database can store a booking.
+
+* Planning ahead: Discuss how to implement race conditions, such as two users trying to book the same seat at the same time.
