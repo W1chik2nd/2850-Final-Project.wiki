@@ -15,3 +15,17 @@
 ***
 ## Flight Results 
 <img width="1033" height="573" alt="Flight Results" src="https://github.com/user-attachments/assets/00013367-34d7-410b-bc33-b5abc758a7ee" />
+
+***
+## Checkout Page
+<img width="794" height="1251" alt="image" src="https://github.com/user-attachments/assets/6fb62836-94f6-42d0-a1fc-e5c0054d36f0" />
+
+
+***
+## Confirmation Page
+<img width="1206" height="1368" alt="image" src="https://github.com/user-attachments/assets/a3fa5029-0253-40d5-90c9-af93b1f874d2" />
+
+
+***
+## Loyalty Page
+<img width="600" height="390" alt="image" src="https://github.com/user-attachments/assets/c6e49a88-c95e-4a58-836c-f11c7f9fdeb4" />
