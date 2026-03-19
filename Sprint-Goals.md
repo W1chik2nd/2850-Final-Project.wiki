@@ -47,6 +47,7 @@ Reviewer confirmed: The code is understandable, meets this exact DoD, and does n
 
 PR builds and runs after merge: The project passes the GitHub CI pipeline and successfully boots via ./gradlew run on the main branch.
 
+
 ***
 
 # Sprint Goal 2:
@@ -86,5 +87,57 @@ Validation: The feature includes at least one automated test (ex. a test verifyi
 Process: All new feature are submitted as a PR and not pushed directly to the main branch.
 
 Review: At least one teammate has reviewed the PR, confirming the code is understandable, meets DoD, and doesn't break the previous existing flight search functionality.
+
+Build: The Ktor project successfully builds and runs after the merge, we have configured GitHub Actions to require a passing CI build (green checkmark) before any teammate is allowed to approve and merge the PR.
+
+***
+
+# Sprint Goal 3:
+* Develop a Manage Booking portal where passengers can (via PNR and Surname) self-manage their flights, and airline staff (Admins) can search and modify any booking to provide customer support.
+
+## Sprint 3 DoD:
+**1. Working & Verified**
+
+Acceptance Criteria Met:
+
+* Passenger can successfully retrieve their booking using a valid PNR and Last Name.
+
+* Airline Admin (Alex) can successfully search the system and retrieve any booking.
+
+* Both user types can view the full flight itinerary, passenger list, and currently assigned seats on a responsive dashboard.
+
+* Both user types can update specific passenger details.
+
+* Both user types can change seat assignments, which correctly unlocks the old seat and locks the new one in the database.
+
+Failure Case Handled:
+ 
+ * If Alex (Admin) and a passenger both have the manage booking portal open at the same time, and both try to change seat assignment at the same time, the PostgreSQL database detects the race condition and safely rolls back the second transaction.
+
+* If a passenger attempts to change their seat or update their passport details for a flight that has already departed, or is within 24 hours of takeoff (check-in period), the Ktor backend intercepts the request and safely blocks the database transaction.
+
+Errors return meaningful responses:
+
+* Seat/data conflict attempts return the UI message: "This booking was just updated by another user or agent. Please refresh the page to see the latest details before making changes."
+
+* Late modification attempts return the UI message: "This flight is within 24 hours of departure. Online modifications are locked. Please see an agent at the desk."
+
+**2. Code Quality Baseline**
+
+* Thin Routes: The route in Routing.kt is thin.
+
+* Safety: There are no unsafe !! operators used.
+
+* Clean Code: Naming follows class standards.
+
+**3. Testing**
+
+Validation: The feature includes a of couple automated tests.
+
+**4. Pull Request & Integration**
+
+Process: All new feature are submitted as a PR and not pushed directly to the main branch.
+
+Review: At least one teammate has reviewed the PR, confirming the code is understandable, meets DoD, and doesn't break the previous existing features.
 
 Build: The Ktor project successfully builds and runs after the merge, we have configured GitHub Actions to require a passing CI build (green checkmark) before any teammate is allowed to approve and merge the PR.
