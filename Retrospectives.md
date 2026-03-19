@@ -29,10 +29,40 @@ _Note: Despite these minor process challenges, there were no critical or major i
 
 ## What to Stop Doing (Drop)
 
-**Informal Code Reviews:** Stop relying on informal group chats (e.g., WhatsApp/Discord) for code-specific feedback. Moving forward, all code issues, reviews, and technical discussions must be done directly on GitHub.
+**Informal Code Reviews:** Stop relying on informal group chats (Instagram) for code-specific feedback. Moving forward, all code issues, reviews, and technical discussions must be done directly on GitHub.
 
 ## Action Items for Next Sprint (Improve)
 
-**Adopt a Test-First Approach: ** Shift toward Test-Driven Development (TDD) by writing tests alongside or before the code to ensure better coverage and design.
+**Test-First Approach:** Shift toward Test-Driven Development by writing tests alongside or before the code to ensure better coverage and design.
 
-**Establish Internal Milestones:** Set internal micro-deadlines within the sprint to improve workflow efficiency and prevent any potential issues before the Sprint deadline.
+**Have Internal Milestones:** Set small soft deadlines within the sprint to improve workflow efficiency and prevent any potential issues before the sprint deadline.
+
+***
+# Sprint 2 Retrospective
+## What Went Well (Successes)
+
+**Beyond the Sprint Goal:** We didn't just meet the requirements for this sprint, we took the time to improve the overall look and feel of the website. Even though our main focus was the loyalty points and checkout, the rest of the site is much more polished now.
+
+## What Didn't Go Well (Challenges)
+
+**Time Management:** The main sprint goal ended up taking a lot more time to complete than we estimated (especially dealing with the database tables and backend logic).
+
+**Responsive Design Issues:** We didn't consider mobile and tablet support early enough. Because we built the pages for a desktop view first, the layouts broke on smaller screens, and we had to spend extra, unplanned time fixing the CSS to make it responsive.
+
+## What to Continue Doing (Keep)
+
+**Often Quick Calls:** Jumping on quick online calls worked really well for us. It made debugging and explaining code much easier than just messaging and raising issues.
+
+**Fixing as We Go:** We should keep up the habit of fixing general UI bugs and improving the website as we spot them, rather than ignoring them.
+
+## What to Stop Doing (Drop)
+
+**Ignoring Mobile Views:** We need to stop leaving mobile testing until the very end of the sprint.
+
+**Underestimating Tasks:** We should stop assuming complex backend or database tasks will be quick. We need to allocate mor time for them so when things don't work as expected, we have enough time to fix them.
+
+## Action Items for Next Sprint (Improve)
+
+**Better Collaboration:** We need to collaborate more closely when building new pages (like the Manage Booking portal next sprint) to make sure the frontend and backend connect smoothly without overriding each other's work.
+
+**Work More Efficiently:** To speed things up, we will test our pages on mobile dimensions while we are building them, instead of waiting until the feature is done. This will save us from having to redo the CSS later.
