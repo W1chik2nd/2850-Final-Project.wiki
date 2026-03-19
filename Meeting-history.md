@@ -186,7 +186,7 @@ We scheduled this meeting with the Product Owner to review our plans for the fli
 * Finish our Sprint 1 goal: Still our sprint goal is not yet complete, we aim to finish it off soon.
 
 ***
-# Meeting 4: Project Kick-off & Infrastructure Setup
+# Meeting 4: Sprint 2 Planning & Role Allocation
 **​Date**: 05/03/2026  
 **Time**: 16:00 - 17:00  
 **Location**: Bragg
@@ -216,3 +216,28 @@ Peijun: [ Responsible for designing the interactive Seat Map in a new checkout.p
 **4. Next meeting**
 * Review the initial seat map wireframes and verify the backend database can store a booking.
 * Planning ahead: Discuss how to implement race conditions, such as two users trying to book the same seat at the same time.
+
+***
+# Meeting 4: Sprint 3 Planning & Role Allocation
+**​Date**: 08/03/2026  
+**Time**: 15:00 - 15:00  
+**Location**: Online (Teams)
+**Attendees**: Abdelrahman, Weize, Peijun, Mohamed 
+
+**Meeting outcomes**:
+
+**1. Review Sprint 2 completion**
+We met to officially review Sprint 2 and count it as done.
+
+**2. Define Sprint 3 Goal**
+Sprint 3 Goal: Develop a Manage Booking portal where passengers can self-manage their flights, and airline staff (Admins) can search and modify any booking to provide customer support.
+
+**3. Assign roles and technical tasks.**
+Each member got assigned a specific role/task to work on.
+
+**4. Action Items**
+* Close out all remaining Sprint 2 tickets on the Kanban board.
+* Work on our assigned roles and have it done by the easter break.
+
+**5. Next meeting**
+* Review our progress on the sprint goal and discuss what we have done so far, a routine check-in basically.
