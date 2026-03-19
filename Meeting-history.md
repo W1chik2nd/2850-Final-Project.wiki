@@ -218,7 +218,7 @@ Peijun: [ Responsible for designing the interactive Seat Map in a new checkout.p
 * Planning ahead: Discuss how to implement race conditions, such as two users trying to book the same seat at the same time.
 
 ***
-# Meeting 4: Sprint 3 Planning & Role Allocation
+# Meeting 5: Sprint 3 Planning & Role Allocation
 **​Date**: 08/03/2026  
 **Time**: 15:00 - 15:00  
 **Location**: Online (Teams)
@@ -227,12 +227,15 @@ Peijun: [ Responsible for designing the interactive Seat Map in a new checkout.p
 **Meeting outcomes**:
 
 **1. Review Sprint 2 completion**
+
 We met to officially review Sprint 2 and count it as done.
 
 **2. Define Sprint 3 Goal**
+
 Sprint 3 Goal: Develop a Manage Booking portal where passengers can self-manage their flights, and airline staff (Admins) can search and modify any booking to provide customer support.
 
 **3. Assign roles and technical tasks.**
+
 Each member got assigned a specific role/task to work on.
 
 **4. Action Items**
