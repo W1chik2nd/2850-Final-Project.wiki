@@ -82,12 +82,12 @@ So that my screen reader can read the flight details to me without getting stuck
 - **Scenario 1: Plain Text Availability**  
   **Given** I have completed a booking,  
   **When** the confirmation email arrives in my inbox,  
-  **Then** it must contain a **"Plain Text"** version that lists the **Reference Number** and **Flight Times** clearly without HTML tables.  
+  **Then** it must be a **"Plain Text"** email that lists the **Reference Number** and **Flight Times** clearly.  
 
 - **Scenario 2: Screen Reader Parsing**  
   **Given** I am viewing the confirmation page,  
   **When** I use my screen reader (e.g., NVDA),  
-  **Then** it must read the itinerary in a logical order (**Date → Time → Flight Number**) rather than reading column headers randomly.
+  **Then** it must read the itinerary in a logical order rather than reading column headers randomly.
 
 ---  
 
