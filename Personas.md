@@ -149,3 +149,40 @@ Chloe, 27. Starbucks Barista who loves taking solo trips to explore new cities o
 * Chloe doesn’t care for luxury business class upgrades right now, her primary use for loyalty points is to score free economy flights for herself later. 
 
 * Chloe doesn't want promotional spam emails, she only creates an account for the functional benefit of saving data, reviewing history, and earning miles. 
+
+***
+### Persona #6: Mateo (International Exchange Student) — (Abdelrahman)
+
+**Context & Role:**
+
+Mateo, 20. An international exchange student studying abroad. He frequently books flights to visit his home country for the holidays or takes short weekend trips to explore nearby cities. He has Deuteranopia (red-green colour blindness). Because English is his second language, he sometimes struggles with complex language that concern his booking (like specific baggage allowances or fare conditions). He is introverted and gets nervous speaking on the phone, preferring digital/text-based communication where he can take his time to read and respond.
+ 
+**Goals & Success:**
+
+* **Language Translation:** Wants to instantly switch the website's language to his native language so he can confidently understand.
+
+* **Website Colour Theme:** Wants to toggle a colourblind-friendly interface (or high-contrast Dark Mode) so he can easily differentiate between  the colours of the website. 
+
+* **Non-human Support:** Wants torResolve booking issues or ask questions via an automated chatbot rather than calling a human customer service agent.  
+
+**Pain Points:**
+
+* **Colour-Reliant UI::** Seat maps that use only red and green colours to show availability, making it impossible for him to know which seats are actually free.   
+
+* **Language Barrier:** Misunderstanding ticket policies because they are written in dense, complex English. 
+
+* **Phone Anxiety:** Having to call a support hotline when a flight is changed, worrying he might not understand the agent's accent or that they won't understand his 
+
+**Constraints & Non-goals:**
+
+**Constraints:**  
+
+* Mateo cannot rely on colour alone to convey information, so the interface must use distinct shapes/icons or text labels alongside high contrast colours to ensure he can easily navigate the site.
+
+* Mateo books using a foreign bank account. To manage his study abroad budget, the system must show him the final price in his native currency upfront.
+
+**Non-goals:**
+
+* Mateo doesn't want to talk to a human agent under any circumstances unless absolutely necessary. 
+
+* Maeto doesn't care about reading a translated travel blog or destination guides, he just needs the basic booking tools and website translated.  
