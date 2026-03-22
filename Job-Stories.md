@@ -143,7 +143,7 @@ So that a customer on the public website cannot accidentally book the same seat 
 
 ---  
 
-### Abdelrahman’s User Stories (Sam & Chloe):
+### Abdelrahman’s User Stories (Sam, Chloe, and Mateo):
 
 ### Sam User Stories: 
 
