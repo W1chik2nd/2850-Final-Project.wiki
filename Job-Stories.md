@@ -196,27 +196,27 @@ I can create a secure account,
 So that I don't have to manually enter my personal information every time I book a new trip.
 
 **Acceptance Criteria:**  
-- **Given** the user is on the registration page, 
-  **When** they enter a properly formatted email and a secure password and submit the form,  
+- **Given** the user is on the registration page,  
+  **When** they enter a properly formatted email and a secure password and submit the form,   
   **Then** the system creates a new account, securely stores the data, and redirects them to the login page with a success message. 
 
-- **Given** the user is filling out the registration form, 
-  **When** they enter an invalid email format or an unsafe password,
+- **Given** the user is filling out the registration form,   
+  **When** they enter an invalid email format or an unsafe password,   
   **Then** the system prevents account creation and displays an error message explaining why.
 
 
 #### User Story 2 — Previous Bookings
-As a budget-conscious student (Chloe), 
-I can view a history of my past flights and exactly how much I paid for them, 
+As a budget-conscious student (Chloe),   
+I can view a history of my past flights and exactly how much I paid for them,   
 So that I can estimate a realistic budget for my upcoming trips. 
 
 **Acceptance Criteria:**  
-- **Given** the user is logged into their account, 
-  **When** they navigate to the "Previous Bookings" section
+- **Given** the user is logged into their account,   
+  **When** they navigate to the "Previous Bookings" section     
   **Then** the system displays a chronological list of their past trips. 
 
-- **Given** the user is viewing their booking history
-  **When** they look at a specific past trip,
+- **Given** the user is viewing their booking history  
+  **When** they look at a specific past trip,  
   **Then** the interface clearly displays the date, destination, airline, and the exact final price paid. 
 
 #### User Story 3 — Loyalty Progarm
@@ -225,12 +225,12 @@ I can see a dedicated loyalty rewards page where I can view my loyalty points an
 So that I can track my progress toward free flights and easily decide how to spend my miles.
 
 **Acceptance Criteria:**  
-- **Given** the user is logged into their account and navigates to the "Loyalty Dashboard" page,
-  **When** the dashboard loads,
+- **Given** the user is logged into their account and navigates to the "Loyalty Dashboard" page,  
+  **When** the dashboard loads,  
   **Then** the system clearly displays their current, up-to-date points balance at the top of the screen.
 
-- **Given** the user has previously booked flights,
-  **When** they view the rewards dashboard,
+- **Given** the user has previously booked flights,  
+  **When** they view the rewards dashboard,  
   **Then** the system displays a "Points History" section showing the exact amount of miles earned for past trips and the amount of points redeemed on flights.
 
 ### Mateo User Stories:
@@ -241,12 +241,12 @@ I want to customize accessibility settings in my user profile,
 So that the entire booking system automatically adjusts its colour mode and contrast to be easily readable for me across all devices. 
 
 **Acceptance Criteria:**  
-- **Given** I am logged into my account and navigating the profile settings page,
-  **When** I customize the accessibility settings,  
+- **Given** I am logged into my account and navigating the profile settings page,  
+  **When** I customize the accessibility settings,    
   **Then** the entire website must instantly showcase the options I customized. 
 
-- **Given** I have previously customized accessibility settings on my account using my laptop,
-  **When** I log into the flight booking application on my mobile device,
+- **Given** I have previously customized accessibility settings on my account using my laptop,  
+  **When** I log into the flight booking application on my mobile device,  
   **Then** the interface must automatically load with the settings I already applied without requiring me to customize it again. 
 
 
@@ -256,25 +256,25 @@ I want to select my native language from a global dropdown menu,
 So that I can accurately read the baggage policies and fare rules without needing to copy and paste text into a translator. 
 
 **Acceptance Criteria:**  
-- **Given** I am on the flight search page, 
-  **When** I change the language option from "English" to "Spanish", 
+- **Given** I am on the flight search page,  
+  **When** I change the language option from "English" to "Spanish",   
   **Then** all pages of the website now show in Spanish. 
 
 
-- **Given** I have switched the site language to Spanish,
-  **When** I encounter a highly specific English term that cannot be directly translated,
+- **Given** I have switched the site language to Spanish,  
+  **When** I encounter a highly specific English term that cannot be directly translated,  
   **Then** the system should display the original term rather than a broken literal translation.
 
 #### User Story 3 — Automated Chatbot Support
-As Mateo (an introverted user who experiences language anxiety),
-I want to use an integrated text-based AI chatbot for booking assistance, 
+As Mateo (an introverted user who experiences language anxiety),   
+I want to use an integrated text-based AI chatbot for booking assistance,   
 So that I can resolve my issues at my own pace without the pressure of speaking to a human agent over the phone. 
 
 **Acceptance Criteria:**  
-- **Given** I need help understanding a certain policy/condition,
-  **When** I open the Chatbot widget and type my question in my native language,
+- **Given** I need help understanding a certain policy/condition,   
+  **When** I open the Chatbot widget and type my question in my native language,   
   **Then** the chatbot should detect my language and reply with an accurate, translated answer to my question. 
 
-- **Given** the chatbot cannot resolve my specific issue,   
-  **When** it no longer can automate a solution,   
+- **Given** the chatbot cannot resolve my specific issue,     
+  **When** it no longer can automate a solution,     
   **Then** it should offer to open a text-based support ticket rather than prompting me to call a support line number.
