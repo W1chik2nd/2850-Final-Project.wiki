@@ -275,6 +275,6 @@ So that I can resolve my issues at my own pace without the pressure of speaking 
   **When** I open the Chatbot widget and type my question in my native language,
   **Then** the chatbot should detect my language and reply with an accurate, translated answer to my question. 
 
-- **Given** the chatbot cannot resolve my specific issue,
-  **When** it no longer can automate a solution,
+- **Given** the chatbot cannot resolve my specific issue,   
+  **When** it no longer can automate a solution,   
   **Then** it should offer to open a text-based support ticket rather than prompting me to call a support line number.
