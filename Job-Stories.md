@@ -232,3 +232,48 @@ So that I can track my progress toward free flights and easily decide how to spe
 - **Given** the user has previously booked flights,
   **When** they view the rewards dashboard,
   **Then** the system displays a "Points History" section showing the exact amount of miles earned for past trips and the amount of points redeemed on flights.
+
+### Mateo User Stories:
+
+#### User Story 1 — Colorblind-Friendly UI & Dark Mode 
+As Mateo (a user with visual accessibility needs), 
+I want to customize accessibility settings in my user profile, 
+So that the entire booking system automatically adjusts its colour mode and contrast to be easily readable for me across all devices. 
+
+**Acceptance Criteria:**  
+- **Given** I am logged into my account and navigating the profile settings page,
+  **When** I customize the accessibility settings,  
+  **Then** the entire website must instantly showcase the options I customized. 
+
+- **Given** I have previously customized accessibility settings on my account using my laptop,
+  **When** I log into the flight booking application on my mobile device,
+  **Then** the interface must automatically load with the settings I already applied without requiring me to customize it again. 
+
+
+#### User Story 2 — Native Language Translation
+As Mateo (an international exchange student), 
+I want to select my native language from a global dropdown menu, 
+So that I can accurately read the baggage policies and fare rules without needing to copy and paste text into a translator. 
+
+**Acceptance Criteria:**  
+- **Given** I am on the flight search page, 
+  **When** I change the language option from "English" to "Spanish", 
+  **Then** all pages of the website now show in Spanish. 
+
+- **Given** I have switched the site language to Spanish, 
+  **When** I encounter a highly specific English term that cannot be directly translated,
+  **Then** the system should display the original term rather than a broken literal translation.
+
+#### User Story 3 — Automated Chatbot Support
+As Mateo (an introverted user who experiences language anxiety), 
+I want to use an integrated text-based AI chatbot for booking assistance, 
+So that I can resolve my issues at my own pace without the pressure of speaking to a human agent over the phone. 
+
+**Acceptance Criteria:**  
+- **Given** I need help understanding a certain policy/condition, 
+  **When** I open the Chatbot widget and type my question in my native language, 
+  **Then** the chatbot should detect my language and reply with an accurate, translated answer to my question. 
+
+- **Given** the chatbot cannot resolve my specific issue,
+  **When** it no longer can automate a solution,
+  **Then** it should offer to open a text-based support ticket rather than prompting me to call a support line number.
