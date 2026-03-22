@@ -260,18 +260,18 @@ So that I can accurately read the baggage policies and fare rules without needin
   **When** I change the language option from "English" to "Spanish", 
   **Then** all pages of the website now show in Spanish. 
 
-- **Given** I have switched the site language to Spanish, 
+- **Given** I have switched the site language to Spanish,
   **When** I encounter a highly specific English term that cannot be directly translated,
   **Then** the system should display the original term rather than a broken literal translation.
 
 #### User Story 3 — Automated Chatbot Support
-As Mateo (an introverted user who experiences language anxiety), 
+As Mateo (an introverted user who experiences language anxiety),
 I want to use an integrated text-based AI chatbot for booking assistance, 
 So that I can resolve my issues at my own pace without the pressure of speaking to a human agent over the phone. 
 
 **Acceptance Criteria:**  
-- **Given** I need help understanding a certain policy/condition, 
-  **When** I open the Chatbot widget and type my question in my native language, 
+- **Given** I need help understanding a certain policy/condition,
+  **When** I open the Chatbot widget and type my question in my native language,
   **Then** the chatbot should detect my language and reply with an accurate, translated answer to my question. 
 
 - **Given** the chatbot cannot resolve my specific issue,
