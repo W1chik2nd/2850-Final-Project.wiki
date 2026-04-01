@@ -32,7 +32,7 @@
 
 ***
 ## Manage Booking Page
-<img width="2237" height="1385" alt="image" src="https://github.com/user-attachments/assets/24614665-5141-4896-b5f5-8f603723ceaa" />
+![Manage Booking](https://github.com/user-attachments/assets/94d97ccc-b873-49a7-b706-6f4e3586406a)
 
 ***
 ## Manage Booking Portal
@@ -40,7 +40,8 @@
 
 ***
 ## Manage Booking (Admin View) Page
-<img width="2219" height="1376" alt="image" src="https://github.com/user-attachments/assets/efb6c085-f9b5-460a-9594-c3796241dae4" />
+![Manage Booking (Admin Side)](https://github.com/user-attachments/assets/b31b74ec-4232-4b62-95ec-e3726a897ce6)
+
 
 
 
