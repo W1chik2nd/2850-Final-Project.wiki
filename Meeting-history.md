@@ -220,7 +220,7 @@ Peijun: [ Responsible for designing the interactive Seat Map in a new checkout.p
 ***
 # Meeting 5: Sprint 3 Planning & Role Allocation
 **​Date**: 08/03/2026  
-**Time**: 15:00 - 15:00  
+**Time**: 15:00 - 16:00  
 **Location**: Online (Teams)
 **Attendees**: Abdelrahman, Weize, Peijun, Mohamed 
 
