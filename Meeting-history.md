@@ -270,10 +270,14 @@ Each member got assigned a specific role/task to work on to finish sprint 4 by t
 
 We talked through what needs to go on the poster and who's responsible for putting it together.
 
+**5. Final reflection and presentation discussion**
 
-**4. Action Items**
+We briefly discussed what's after the poster and code submission.
+
+
+**6. Action Items**
 * Close out all remaining Sprint 3 tickets on the Kanban board.
 * Work on our assigned roles and have it done by end of the week.
 
-**5. Next meeting**
-* Review our progress on the sprint goal and discuss what we have done so far, a routine check-in basically.
+**7. Next meeting**
+* Final review session before submission — check the main branch runs cleanly, everyone's happy with the poster, and we've practiced the demo at least once.
