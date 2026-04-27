@@ -141,3 +141,50 @@ Process: All new feature are submitted as a PR and not pushed directly to the ma
 Review: At least one teammate has reviewed the PR, confirming the code is understandable, meets DoD, and doesn't break the previous existing features.
 
 Build: The Ktor project successfully builds and runs after the merge, we have configured GitHub Actions to require a passing CI build (green checkmark) before any teammate is allowed to approve and merge the PR.
+
+***
+
+# Sprint Goal 4:
+* Stabilise and polish the full system so it is ready for demo and presentation - fixing any bugs and making sure every documented feature works perfectly.
+
+## Sprint r DoD:
+**1. Working & Verified**
+
+Acceptance Criteria Met:
+
+* Every feature from Sprints 1–3 works correctly on the main branch with no crashes, broken routes, or half-finished UI states visible to a user.
+
+* The interface passes a final accessibility check — no Level A WCAG errors, ARIA labels are present where needed, and the site is navigable by keyboard alone.
+
+* The full user journey (search → book → manage booking → admin view) runs cleanly from start to finish.
+
+* All known bugs logged on the GitHub are fixed.
+
+
+Failure Case Handled:
+ 
+ * Any case found during final testing returns a sensible error message rather than a stack trace or blank screen.
+
+Errors return meaningful responses:
+
+* The full error message vocabulary is consistent.
+
+**2. Code Quality Baseline**
+
+* Thin Routes: The route in Routing.kt is thin.
+
+* Safety: There are no unsafe !! operators used.
+
+* Clean Code: Naming follows class standards.
+
+**3. Testing**
+
+Validation: The feature includes a of couple automated tests.
+
+**4. Pull Request & Integration**
+
+Process: All new feature are submitted as a PR and not pushed directly to the main branch.
+
+Review: At least one teammate has reviewed the PR, confirming the code is understandable, meets DoD, and doesn't break the previous existing features.
+
+Build: The Ktor project successfully builds and runs after the merge, we have configured GitHub Actions to require a passing CI build (green checkmark) before any teammate is allowed to approve and merge the PR.
