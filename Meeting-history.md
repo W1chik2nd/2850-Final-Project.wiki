@@ -244,3 +244,36 @@ Each member got assigned a specific role/task to work on.
 
 **5. Next meeting**
 * Review our progress on the sprint goal and discuss what we have done so far, a routine check-in basically.
+
+***
+# Meeting 6: Sprint 4 Planning & Role Allocation
+**​Date**: 27/04/2026  
+**Time**: 13:00 - 14:00  
+**Location**: Online (Teams)
+**Attendees**: Abdelrahman, Weize, Peijun, Mohamed 
+
+**Meeting outcomes**:
+
+**1. Review Sprint 3 completion**
+
+We met to officially review Sprint 3 and count it as done.
+
+**2. Define Sprint 4 Goal**
+
+Sprint 4 Goal: Stabilise and polish the full system so it is ready for demo and presentation - fixing any bugs and making sure every documented feature works perfectly.
+
+**3. Assign roles and technical tasks.**
+
+Each member got assigned a specific role/task to work on to finish sprint 4 by the end of the week.
+
+**4. Poster Discussion.**
+
+We talked through what needs to go on the poster and who's responsible for putting it together.
+
+
+**4. Action Items**
+* Close out all remaining Sprint 3 tickets on the Kanban board.
+* Work on our assigned roles and have it done by end of the week.
+
+**5. Next meeting**
+* Review our progress on the sprint goal and discuss what we have done so far, a routine check-in basically.
