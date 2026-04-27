@@ -147,7 +147,7 @@ Build: The Ktor project successfully builds and runs after the merge, we have co
 # Sprint Goal 4:
 * Stabilise and polish the full system so it is ready for demo and presentation - fixing any bugs and making sure every documented feature works perfectly.
 
-## Sprint r DoD:
+## Sprint 4 DoD:
 **1. Working & Verified**
 
 Acceptance Criteria Met:
