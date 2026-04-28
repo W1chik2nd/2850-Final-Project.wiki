@@ -1,3 +1,27 @@
+The user enters the system through `Routing`, which calls service objects such as `FlightService`, `BookingService`, `SeatService`, and `LoyaltyService`. These services contain the business logic.
+
+The database layer is represented by Exposed `Table` objects. For example, `Users`, `Bookings`, `Flights`, `Tickets`, and `Seats` are Kotlin objects that map to database tables.
+
+The central booking flow is:
+
+1. A `Users` record can own many `Bookings`.
+2. A `Bookings` record can include many `Passengers` through `BookingPassengers`.
+3. A `Tickets` record links a booking, passenger, and flight.
+4. A `Seats` record belongs to a flight.
+5. A `SeatAssignments` record links a ticket to a seat.
+6. A `Payments` record belongs to a booking.
+
+The loyalty flow is:
+
+1. A user has one `LoyaltyAccounts` record.
+2. A user can have many `LoyaltyTransactions`.
+3. Rewards are stored in `RewardsCatalog`.
+4. Redeemed rewards are stored in `UserRewardInventories`.
+5. Rewards applied to a booking are stored in `BookingEnhancementApplications`.
+
+The flight search flow uses `Flights`, `Airports`, `Airlines`, and `Fares`, then returns DTOs such as `Itinerary` and `Leg` for the UI.
+
+
 ```mermaid
 classDiagram
     direction LR
