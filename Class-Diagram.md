@@ -21,6 +21,7 @@ The loyalty flow is:
 
 The flight search flow uses `Flights`, `Airports`, `Airlines`, and `Fares`, then returns DTOs such as `Itinerary` and `Leg` for the UI.
 
+---
 
 ```mermaid
 classDiagram
