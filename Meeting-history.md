@@ -281,3 +281,31 @@ We briefly discussed what's after the poster and code submission.
 
 **7. Next meeting**
 * Final review session before submission — check the main branch runs cleanly, everyone's happy with the poster, and we've practiced the demo at least once.
+
+
+***
+# Product Owner Check-in
+**Date:** 01/05/2026
+
+**Time:** 10:30 AM - 11:10 AM
+
+**Location:** Bragg 2.23
+
+**Attendees:** Abdelrahman, Peijun, and Product Owner
+
+**Purpose of the Meeting:**
+We scheduled this meeting with the Product Owner to review our final system and recieve feedback/suggestions on any final improvements before submitting.
+
+**What We Discussed:**
+
+* Improvements: We recieved a couple small suggestions on what to change to improve the website.
+
+* System Feedback: Overall, we recieved positive feedback on our system.
+
+* Demo Advice: Product Owner gave us some advice/tips on what to do during the demo.
+
+**Next Steps / Action Items:**
+
+* Implement Suggestions: We need to implement the suggestions that we recieved from the Product Owner.
+
+* Discuss Demo Strategy: Discuss and prepare for the demo, as well creating a poster.
