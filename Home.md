@@ -68,6 +68,32 @@ http://localhost:8080
 ```
 ---
 
+## Documentation and Evidence
+
+Project documentation is stored under `docs/`.
+
+| Document | Purpose |
+|----------|---------|
+| `docs/coding-standards/kotlin-coding-standard.md` | Team Kotlin, Ktor routing, service-layer, naming, formatting, validation, and error-handling standards agreed before implementation. |
+| `docs/coding-standards/database-schema-standard.md` | Team database schema conventions for table names, column names, keys, indexes, nullability, and money/date handling. |
+| `docs/coding-standards/testing-and-security-standard.md` | Team testing, security, CI, and evidence standards agreed before implementation. |
+| `docs/security-testing-evidence.md` | Evidence summary for the automated security tests, including report paths and test coverage. |
+
+Security test evidence can be regenerated with:
+
+```bash
+./gradlew cleanTest test --tests com.flightbooking.SecurityTest
+```
+
+The generated Gradle reports are available under:
+
+```text
+build/reports/tests/test/
+build/test-results/test/
+```
+
+---
+
 ## Features
 
 **Booking System**
@@ -108,7 +134,7 @@ http://localhost:8080
 COMP2850-Final-Project/
 ├── .github/                  # GitHub Actions workflows
 ├── database/                 # Database setup and migrations
-├── docs/                     # Project documentation (Wireframes and Diagram)
+├── docs/                     # Project documentation, coding standards, and evidence
 ├── src/
 │   ├── main/
 │   │   ├── kotlin/com/flightbooking/
@@ -131,4 +157,4 @@ COMP2850-Final-Project/
  
 ---
 
-*Last updated: May 2026 | Abdelrahman Ahmed*
+*Last updated: May 2026 | Weize Zheng*
