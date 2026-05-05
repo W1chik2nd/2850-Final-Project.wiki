@@ -309,3 +309,36 @@ We scheduled this meeting with the Product Owner to review our final system and 
 * Implement Suggestions: We need to implement the suggestions that we recieved from the Product Owner.
 
 * Discuss Demo Strategy: Discuss and prepare for the demo, as well creating a poster.
+
+***
+# Meeting 7: Poster & Demo Role Split Discussion
+**​Date**: 05/05/2026  
+**Time**: 15:00 - 16:00  
+**Location**: Bragg 
+**Attendees**: Abdelrahman, Weize, and Peijun 
+
+**Meeting outcomes**:
+
+**1. Poster Discussion**
+
+We went through what should actually be on the poster. The main decision was to keep it focused and brief, don't try to include in every feature, just make the most important stuff show clearly.
+
+**2. Demo Role Split**
+
+We agreed on who's presenting which part of the demo on the 11th and briefly discussed/created a script.
+
+**3. Assign roles and technical tasks.**
+
+Each member got assigned a specific role/task to work on to finish sprint 4 by the end of the week.
+
+**4. Poster Discussion.**
+
+We talked through what needs to go on the poster and who's responsible for putting it together.
+
+
+**5. Action Items**
+* Finalize poster 
+* Meet again to have a mock run of the demo
+
+**6. Next meeting**
+* Full mock demo run
