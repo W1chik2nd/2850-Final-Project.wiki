@@ -66,3 +66,56 @@ _Note: Despite these minor process challenges, there were no critical or major i
 **Better Collaboration:** We need to collaborate more closely when building new pages (like the Manage Booking portal next sprint) to make sure the frontend and backend connect smoothly without overriding each other's work.
 
 **Work More Efficiently:** To speed things up, we will test our pages on mobile dimensions while we are building them, instead of waiting until the feature is done. This will save us from having to redo the CSS later.
+
+***
+# Sprint 3 Retrospective
+## What Went Well (Successes)
+
+**Admin and User Interaction**: Staff can now search any booking and make edits on behalf of a customer. Getting the role separation right (passenger vs. admin) took some work but it's now working properly with no overlap in what each user type can see or do.
+
+## What Didn't Go Well (Challenges)
+
+**Testing Coverage Fell Behind:** We focused heavily on getting features working and didn't keep tests up to date alongside them. By the end of the sprint, there were parts of the new portal with very thin test coverage.
+
+## What to Continue Doing (Keep)
+
+**Raising Issues Quickly**: A couple of issues this sprint got resolved fast because someone flagged them in the group call the same day. Keep doing that rather than sitting on problems.
+
+## What to Stop Doing (Drop)
+
+**Leaving Testing to the End**: Validation and error handling need to go in at the same time as the feature, not at the end.
+
+## Action Items for Next Sprint (Improve)
+
+**End-to-End Demo**: We need to walk through every user journey (passenger booking, managing a booking, admin modifying a reservation) as a group at least once before the deadline to catch anything that slipped through.
+
+***
+# Sprint 4 Retrospective
+## What Went Well (Successes)
+
+**Full System Works Perfectly**: Everything we set out to build across all four sprints is functional. Doing a full run-through together in the final week revealed a few things, but nothing that couldn't be fixed.
+
+**Demo Prep Felt Natural**: Practising the demo relating our personas and job stories made it easier to structure the walkthrough.
+
+## What Didn't Go Well (Challenges)
+
+**Left Too Much Fixing to the Final Sprint**: A big part of Sprint 4 was spent cleaning up things that should have been fixed in earlier sprints. None of it were big fixes, but it added up.
+
+## What to Continue Doing (Keep)
+
+**Honest Retrospectives**: The retrospectives were a decent forcing function to actually reflect on what wasn't working rather than just moving on. Worth keeping the habit in future projects.
+
+
+## What to Stop Doing (Drop)
+
+**Leaving "Finishing up" for the Final Sprint**: Sprint 4 should have been about confidence and practicing the demo, not finishing up and fixing any left over errors.. In future, "done" should mean fully functional, not just working.
+
+## Action Items (Final Reflections)
+
+**Demo**: Walk through each feature linked to a persona. Don't just show what it does, explain why we built it that way and what feedback shaped it.
+
+**Reflection**: The retrospectives are a good record of how we actually worked, not just how we intended to work. Refer back to them when writing our final reflection.
+
+
+
+
