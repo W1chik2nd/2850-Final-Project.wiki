@@ -187,9 +187,9 @@ So that I don't get frustrated and assume the website is broken or unsafe.
   **When** the system processes the request,  
   **Then** the results must be loaded and shown to me within a couple seconds on a standard 4G connection.  
 
-- **Given** that the search results are being fetched from the database,  
-  **When** the response time exceeds a couple seconds,  
-  **Then** the system must display a loading screen to reassure me that the site is functioning.
+- **Given** that the search results are being fetched from the database,    
+  **When** the response time exceeds a couple seconds,    
+  **Then** the system must display a loading screen to reassure me that the site is functioning.   
 
 
 #### User Story 2 — Price Per Person (All Taxes Included)  
@@ -201,13 +201,13 @@ So that I know exactly how much money to request from my friends before we book.
 
 **Acceptance Criteria:**
  
-- **Given** I am viewing flight search results,
-  **When** a flight is listed,
-  **Then** the price shown is the final total including all taxes and fees with no hidden charges added at checkout.
+- **Given** I am viewing flight search results,    
+  **When** a flight is listed,    
+  **Then** the price shown is the final total including all taxes and fees with no hidden charges added at checkout.   
 
-- **Given** I select a flight and reach the review page,
-  **When** I review the order summary,
-  **Then** the total matches what was shown on the results page for the number of passengers I selected.
+- **Given** I select a flight and reach the review page,    
+  **When** I review the order summary,   
+  **Then** the total matches what was shown on the results page for the number of passengers I selected.   
 
 
 #### User Story 3 — Visual Map with Stopovers  
@@ -236,13 +236,13 @@ So that I can share it in my group chat and get approval from my friends without
 
 **Acceptance Criteria:**
  
-- **Given** I am viewing a booking confirmation or itinerary,
-  **When** I click "Share Itinerary",
-  **Then** a unique link is generated that anyone can open to view the itinerary without needing an account.
+- **Given** I am viewing a booking confirmation or itinerary,   
+  **When** I click "Share Itinerary",    
+  **Then** a unique link is generated that anyone can open to view the itinerary without needing an account.   
 
-- **Given** an itinerary link has been generated,
-  **When** someone opens it,
-  **Then** they see the flight details but cannot make changes to the booking.
+- **Given** an itinerary link has been generated,   
+  **When** someone opens it,   
+  **Then** they see the flight details but cannot make changes to the booking.   
 
 ### Chloe User Stories:
 
