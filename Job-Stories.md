@@ -43,6 +43,7 @@ As **Amir** (the corporate expense claimant),
 I want to download a PDF receipt for my booking immediately after payment,  
 So that I can upload it to my company's expense portal for reimbursement.
 
+**Priority:** Should Have | **Sprint:** 2
 
 **Acceptance Criteria:**  
 - **Scenario 1: Generating the PDF**  
@@ -64,6 +65,8 @@ As **Margaret** (a visually impaired traveller using a screen reader),
 I want to navigate the entire booking interface using only keyboard controls and audible cues (ARIA labels),  
 So that I can book flights independently without needing sighted assistance.
 
+**Priority:** Must Have | **Sprint:** 1
+
 **Acceptance Criteria:**  
 - **Given** I am using a screen reader,  
   **When** I tab through the flight results,  
@@ -79,6 +82,8 @@ As **Margaret** (an older traveler who may make typing errors),
 I want to have the search bar suggest the correct destination even if I misspell it or miss a character,  
 So that I can find my flights without the frustration of "No Results Found" errors or having to search again.
 
+**Priority:** Should Have | **Sprint:** 2
+
 **Acceptance Criteria:**  
 - **Given** I am typing a destination in the search bar,  
   **When** I type **"Lodon"** instead of **"London"**,  
@@ -93,6 +98,8 @@ So that I can find my flights without the frustration of "No Results Found" erro
 As **Margaret** (the family organizer),  
 I want to receive a plain-text booking confirmation via email,  
 So that my screen reader can read the flight details to me without getting stuck on complex images or layout tables.
+
+**Priority:** Should Have | **Sprint:** 2
 
 **Acceptance Criteria:**  
 - **Scenario 1: Plain Text Availability**  
@@ -114,6 +121,8 @@ As **Alex** (the Operations Agent),
 I want to change a flight's status to cancelled or delayed via the dashboard,  
 So that public users stop booking tickets for that flight immediately.
 
+**Priority:** Must Have | **Sprint:** 3
+
 **Acceptance Criteria:**  
 - **Scenario 1: Instant Propagation**  
   **Given** Flight 101 is currently **"On Time"**,  
@@ -131,6 +140,8 @@ As **Alex** (the support agent),
 I want to search for a booking using the unique booking reference number,  
 So that I can instantly pull up the correct customer details without scrolling through thousands of records.
 
+**Priority:** Must Have | **Sprint:** 3
+
 **Acceptance Criteria:**  
 - **Scenario 1: Successful Search**  
   **Given** a booking exists with reference **"xxyy"**,  
@@ -147,6 +158,8 @@ So that I can instantly pull up the correct customer details without scrolling t
 As a flight reservation system administrator,  
 I can instantly lock a specific seat when booking it for someone,  
 So that a customer on the public website cannot accidentally book the same seat that I’m booking for someone else.
+
+**Priority:** Must Have | **Sprint:** 3
 
 **Acceptance Criteria:**  
 - **Given** that a seat is currently **"Available"** on the public website,  
@@ -168,6 +181,8 @@ As **Sam** (the tech literate student),
 I can see flight search results load in a couple seconds,  
 So that I don't get frustrated and assume the website is broken or unsafe.
 
+**Priority:** Must Have | **Sprint:** 1
+
 **Acceptance Criteria:**  
 - **Given** that I have submitted a flight search,  
   **When** the system processes the request,  
@@ -183,11 +198,25 @@ As **Sam** (the budget organizer),
 I can see the total trip price (including all taxes) immediately on the search results,  
 So that I know exactly how much money to request from my friends before we book.
 
+**Priority:** Must Have | **Sprint:** 1
+
+**Acceptance Criteria:**
+ 
+- **Given** I am viewing flight search results,
+  **When** a flight is listed,
+  **Then** the price shown is the final total including all taxes and fees with no hidden charges added at checkout.
+
+- **Given** I select a flight and reach the review page,
+  **When** I review the order summary,
+  **Then** the total matches what was shown on the results page for the number of passengers I selected.
+
 
 #### User Story 3 — Visual Map with Stopovers  
 As **Sam** (the visual planner),  
 I can view my flight route and stopovers plotted on an interactive map,  
 So that I can instantly understand if a cheaper route has a complex or unreasonable layover.
+
+**Priority:** Could Have | **Sprint:** 2
 
 **Acceptance Criteria:**  
 - **Given** I have selected a flight from **"London"** to **"Tokyo"** with a stop in **"Dubai"**,  
@@ -204,12 +233,26 @@ As **Sam** (the group’s planner),
 I can copy a direct link to a specific flight itinerary,  
 So that I can share it in my group chat and get approval from my friends without them having to search for it themselves.
 
+**Priority:** Could Have | **Sprint:** 3
+
+**Acceptance Criteria:**
+ 
+- **Given** I am viewing a booking confirmation or itinerary,
+  **When** I click "Share Itinerary",
+  **Then** a unique link is generated that anyone can open to view the itinerary without needing an account.
+
+- **Given** an itinerary link has been generated,
+  **When** someone opens it,
+  **Then** they see the flight details but cannot make changes to the booking.
+
 ### Chloe User Stories:
 
 #### User Story 1 — Account Creation
 As a frequent solo traveler (Chloe),  
 I can create a secure account,  
 So that I don't have to manually enter my personal information every time I book a new trip.
+
+**Priority:** Must Have | **Sprint:** 1
 
 **Acceptance Criteria:**  
 - **Given** the user is on the registration page,  
@@ -226,6 +269,8 @@ As a budget-conscious student (Chloe),
 I can view a history of my past flights and exactly how much I paid for them,   
 So that I can estimate a realistic budget for my upcoming trips. 
 
+**Priority:** Should Have | **Sprint:** 2
+
 **Acceptance Criteria:**  
 - **Given** the user is logged into their account,   
   **When** they navigate to the "Previous Bookings" section     
@@ -239,6 +284,8 @@ So that I can estimate a realistic budget for my upcoming trips.
 As a strategic budgeter (Chloe), 
 I can see a dedicated loyalty rewards page where I can view my loyalty points and redemption options, 
 So that I can track my progress toward free flights and easily decide how to spend my miles.
+
+**Priority:** Should Have | **Sprint:** 2
 
 **Acceptance Criteria:**  
 - **Given** the user is logged into their account and navigates to the "Loyalty Dashboard" page,  
@@ -256,6 +303,9 @@ As Mateo (a user with visual accessibility needs),
 I want to customize accessibility settings in my user profile, 
 So that the entire booking system automatically adjusts its colour mode and contrast to be easily readable for me across all devices. 
 
+**Priority:** Should Have | **Sprint:** 3
+
+
 **Acceptance Criteria:**  
 - **Given** I am logged into my account and navigating the profile settings page,  
   **When** I customize the accessibility settings,    
@@ -271,6 +321,8 @@ As Mateo (an international exchange student),
 I want to select my native language from a global dropdown menu, 
 So that I can accurately read the baggage policies and fare rules without needing to copy and paste text into a translator. 
 
+**Priority:** Should Have | **Sprint:** 3
+
 **Acceptance Criteria:**  
 - **Given** I am on the flight search page,  
   **When** I change the language option from "English" to "Spanish",   
@@ -285,6 +337,8 @@ So that I can accurately read the baggage policies and fare rules without needin
 As Mateo (an introverted user who experiences language anxiety),   
 I want to use an integrated text-based AI chatbot for booking assistance,   
 So that I can resolve my issues at my own pace without the pressure of speaking to a human agent over the phone. 
+
+**Priority:** Should Have | **Sprint:** 3
 
 **Acceptance Criteria:**  
 - **Given** I need help understanding a certain policy/condition,   
