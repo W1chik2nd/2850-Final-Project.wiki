@@ -77,7 +77,8 @@ Project documentation is stored under `docs/`.
 | `docs/coding-standards/kotlin-coding-standard.md` | Team Kotlin, Ktor routing, service-layer, naming, formatting, validation, and error-handling standards agreed before implementation. |
 | `docs/coding-standards/database-schema-standard.md` | Team database schema conventions for table names, column names, keys, indexes, nullability, and money/date handling. |
 | `docs/coding-standards/testing-and-security-standard.md` | Team testing, security, CI, and evidence standards agreed before implementation. |
-| `docs/security-testing-evidence.md` | Evidence summary for the automated security tests, including report paths and test coverage. |
+| `docs/security-testing.md` | Evidence summary for the automated security tests, including report paths and test coverage. |
+| `docs/ux-testing.md` | Evidence summary for the ux testing as well as changes made after each test. |
 
 Security test evidence can be regenerated with:
 
