@@ -7,7 +7,7 @@ As **Amir** (a time-efficient businessman),
 I want to quickly book flights and manage last-minute changes within a single interface,  
 So that I can maintain my professional schedule despite shifting deadlines.
 
-**Priority:** Must Have | **Estimate:** 8 points | **Sprint:** 1
+**Priority:** Must Have | **Sprint:** 1
 
 **Acceptance Criteria:**
  
