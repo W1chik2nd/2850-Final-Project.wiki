@@ -11,14 +11,13 @@ So that I can maintain my professional schedule despite shifting deadlines.
 
 **Acceptance Criteria:**
  
-- **Given** I have an existing confirmed booking,
-  **When** I open the manage booking page and request a date change, 
-  **Then** the system updates my travel date and sends a confirmation email without 
-  requiring me to re-enter passenger details.
+- **Given** I have an existing confirmed booking, 
+  **When** I open the manage booking page and request a date change,  
+  **Then** the system updates my travel date and sends a confirmation email without requiring me to re-enter passenger details.
 
-- **Given** a flight is departing in less than 3 hours,
-  **When** I open the manage booking page and request a flight change to that flight,
-  **Then** the system rejects it with an explanation.
+- **Given** a flight is departing in less than 3 hours,  
+  **When** I open the manage booking page and request a flight change to that flight,  
+  **Then** the system rejects it with an explanation.  
 
 
 #### User Story 2 — Visual Seat Selection for Comfort  
