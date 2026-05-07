@@ -7,11 +7,26 @@ As **Amir** (a time-efficient businessman),
 I want to quickly book flights and manage last-minute changes within a single interface,  
 So that I can maintain my professional schedule despite shifting deadlines.
 
+**Priority:** Must Have | **Estimate:** 8 points | **Sprint:** 1
+
+**Acceptance Criteria:**
+ 
+- **Given** I have an existing confirmed booking,
+  **When** I open the manage booking page and request a date change,
+  **Then** the system updates my travel date and sends a confirmation email without
+  requiring me to re-enter passenger details.
+
+- **Given** a flight is departing in less than 3 hours,
+  **When** I open the manage booking page and request a flight change to that flight,
+  **Then** the system rejects it with an explanation.
+
 
 #### User Story 2 — Visual Seat Selection for Comfort  
 As **Amir** (a business traveller who values comfort),  
 I want to select my preferred aisle seat from a clear visual seat map,  
 So that I can travel comfortably and avoid uncertainty.
+
+**Priority:** Should Have | **Sprint:** 2
 
 **Acceptance Criteria:**  
 - **Given** I am on the seat selection screen,  
@@ -27,6 +42,7 @@ So that I can travel comfortably and avoid uncertainty.
 As **Amir** (the corporate expense claimant),  
 I want to download a PDF receipt for my booking immediately after payment,  
 So that I can upload it to my company's expense portal for reimbursement.
+
 
 **Acceptance Criteria:**  
 - **Scenario 1: Generating the PDF**  
