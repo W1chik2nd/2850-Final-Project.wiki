@@ -10,7 +10,7 @@ A full-stack flight booking web application built in Kotlin, developed as part o
 | Name | GitHub Username |
 |------|-----------------|
 | Abdelrahman Ahmed | @aabdo95 |
-| Weize Zhang | @W1chik2nd |
+| Weize Zheng | @W1chik2nd |
 | Peijun Gu | @hfnz4996 |
 | Mohamed Tamamy | @mohamedtamamy |
 
@@ -79,6 +79,7 @@ Project documentation is stored under `docs/`.
 | `docs/coding-standards/testing-and-security-standard.md` | Team testing, security, CI, and evidence standards agreed before implementation. |
 | `docs/security-testing.md` | Evidence summary for the automated security tests, including report paths and test coverage. |
 | `docs/ux-testing.md` | Evidence summary for the ux testing as well as changes made after each test. |
+| `docs/accessibility-testing.md` | Evidence of accessibility testing, including WAVE audits, keyboard/screen-reader checks, colour-blind mode testing, and fixes made for WCAG issues. |
 
 Security test evidence can be regenerated with:
 
@@ -135,7 +136,7 @@ build/test-results/test/
 COMP2850-Final-Project/
 ├── .github/                  # GitHub Actions workflows
 ├── database/                 # Database setup and migrations
-├── docs/                     # Project documentation, coding standards, and evidence
+├── docs/                     # Project documentation, coding standards, and test evidence
 ├── src/
 │   ├── main/
 │   │   ├── kotlin/com/flightbooking/
@@ -158,4 +159,4 @@ COMP2850-Final-Project/
  
 ---
 
-*Last updated: May 2026 | Weize Zheng*
+*Last updated: May 2026 | Abdelrahman Ahmed*
