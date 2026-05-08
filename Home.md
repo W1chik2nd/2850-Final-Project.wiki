@@ -31,6 +31,16 @@ Product Owner: Ban Adil (@BanAdil)
 
 ## Getting Started
 
+### Java Version
+
+This project runs on **Java 21**. Before starting the application, check your Java version:
+
+```bash
+java -version
+```
+
+If your local Java version is different, switch to a Java 21 JDK first, then run the Gradle commands below.
+
 ### Run the Application
 
 ```bash
