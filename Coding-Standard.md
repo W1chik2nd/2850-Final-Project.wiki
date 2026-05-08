@@ -244,3 +244,135 @@ Run both style and tests before submission:
 - If a test report shows `0 tests`, rerun with `./gradlew cleanTest test`; empty reports can be produced by an incorrect `--tests` filter.
 - Do not submit evidence from failed or empty test runs.
 
+---
+
+# Database Schema Standard
+
+## Purpose
+
+This standard defines the database schema rules agreed before implementation for the AeroVantage application. All tables, columns, keys, indexes, and Exposed schema definitions should follow these conventions so the database remains consistent, readable, and safe to maintain.
+
+## Table Definition Pattern
+
+- Each database table should be represented by a Kotlin `object` extending `Table`.
+- The Kotlin object name should be plural or domain-specific in `PascalCase`.
+- The physical database table name should use lowercase `snake_case`.
+- Add a short KDoc comment above each table explaining its business role.
+
+Example:
+
+```kotlin
+/**
+ * Temporary seat holds used while a booking or seat-change flow is in progress.
+ */
+object SeatLocks : Table("seat_lock") {
+    val seatLockId = integer("seat_lock_id").autoIncrement()
+    override val primaryKey = PrimaryKey(seatLockId)
+}
+```
+
+## Naming Conventions
+
+| Item | Convention | Example |
+|---|---|---|
+| Kotlin table object | `PascalCase` | `FlightStatusOverrides` |
+| Database table name | `snake_case` | `flight_status_override` |
+| Kotlin column property | `camelCase` | `bookingReference` |
+| Database column name | `snake_case` | `booking_reference` |
+| Primary key property | domain name + `Id` | `bookingId`, `passengerId` |
+| Foreign key property | referenced domain + `Id` | `userId`, `flightId` |
+
+## Primary Keys
+
+- Define the primary key explicitly with `override val primaryKey = PrimaryKey(...)`.
+- Use domain-specific integer IDs for transactional entities such as bookings, passengers, users, tickets, and payments.
+- Use stable natural keys only when the domain provides a reliable identifier, such as airport IATA codes, airline IATA codes, and flight IDs.
+- Use composite primary keys only for join tables, such as `BookingPassengers`.
+
+Example:
+
+```kotlin
+object BookingPassengers : Table("booking_passenger") {
+    val bookingId = integer("booking_id") references Bookings.bookingId
+    val passengerId = integer("passenger_id") references Passengers.passengerId
+
+    override val primaryKey = PrimaryKey(bookingId, passengerId)
+}
+```
+
+## Foreign Keys
+
+- Use Exposed `references` for required relationships.
+- Use `optReference` for nullable relationships.
+- Keep foreign key names aligned with the referenced table.
+- Do not store duplicate denormalised IDs unless there is a clear query or audit reason.
+
+Example:
+
+```kotlin
+val bookingId = integer("booking_id") references Bookings.bookingId
+val respondedBy = optReference("responded_by", Users.userId)
+```
+
+## Nullability And Defaults
+
+- Mark optional columns with `.nullable()`.
+- Use `.default(...)` for known default states such as `scheduled`, `active`, `open`, or `GBP`.
+- Avoid nullable Boolean columns. Prefer `bool(...).default(false)` where possible.
+- Nullable fields should represent genuinely missing data, not unvalidated data.
+
+Example:
+
+```kotlin
+val status = varchar("status", 20).default("scheduled")
+val aircraftType = varchar("aircraft_type", 20).nullable()
+val isExitRow = bool("is_exit_row").default(false)
+```
+
+## Money, Dates, And Times
+
+- Store money using `decimal`, not floating point types.
+- Use `(10, 2)` precision for currency amounts unless a larger range is required.
+- Use `date` for travel dates and dates of birth.
+- Use `datetime` for local application timestamps.
+- Use `timestampWithTimeZone` for flight schedule times stored in UTC.
+
+Example:
+
+```kotlin
+val totalPrice = decimal("total_price", 10, 2).nullable()
+val travelDate = date("travel_date")
+val departureTimeUtc = timestampWithTimeZone("departure_time_utc")
+```
+
+## Indexes And Constraints
+
+- Add `uniqueIndex` for natural uniqueness constraints, such as booking references or one override per flight/date.
+- Add regular indexes for frequently filtered columns such as user ID, status, and created date.
+- Name important unique indexes explicitly when it improves readability.
+
+Example:
+
+```kotlin
+init {
+    uniqueIndex("ux_flight_status_override_flight_date", flightId, travelDate)
+    index(false, userId)
+    index(false, status)
+}
+```
+
+## Schema Evolution
+
+- Runtime-managed tables can be created using `SchemaUtils.createMissingTablesAndColumns`.
+- Production schema changes should be planned carefully before deployment.
+- Keep the Exposed table definition file as the source of truth for application schema definitions.
+- Test schema changes against the H2 test database and the PostgreSQL-compatible mode used by the project.
+
+## Security And Privacy
+
+- Store password hashes only; never store plaintext passwords.
+- Keep personally identifiable information limited to fields needed by the booking workflow.
+- Avoid placing sensitive data in logs, generated reports, or screenshots.
+- Foreign keys should protect ownership boundaries between users, bookings, passengers, payments, loyalty, and seats.
+
+
