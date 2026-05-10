@@ -163,11 +163,11 @@ Mateo, 20. An international exchange student studying abroad. He frequently book
 
 * **Website Colour Theme:** Wants to toggle a colourblind-friendly interface (or high-contrast Dark Mode) so he can easily differentiate between  the colours of the website. 
 
-* **Non-human Support:** Wants torResolve booking issues or ask questions via an automated chatbot rather than calling a human customer service agent.  
+* **Non-human Support:** Wants to resolve booking issues or ask questions via an automated chatbot rather than calling a human customer service agent.  
 
 **Pain Points:**
 
-* **Colour-Reliant UI::** Seat maps that use only red and green colours to show availability, making it impossible for him to know which seats are actually free.   
+* **Colour-Reliant UI:** Seat maps that use only red and green colours to show availability, making it impossible for him to know which seats are actually free.   
 
 * **Language Barrier:** Misunderstanding ticket policies because they are written in dense, complex English. 
 
